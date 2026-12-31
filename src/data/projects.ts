@@ -21,22 +21,20 @@ export const projects: Project[] = [
   },
   {
     slug: "ecommerce",
-    title: "E-commerce Full Stack",
+    title: "VOLT: E-commerce de ropa",
     description:
-      "Plataforma e-commerce con catálogo, carrito y flujo de compra optimizado.",
-    stack: ["Astro", "React", "Node.js", "Tailwind", "Stripe"],
+      "Tienda online de ropa (demo) con catálogo, filtros, carrito y cupones. Sin pagos reales.",
+    stack: ["React", "Vite", "Tailwind", "Zustand"],
     image: "/projects/volt.png",
-    demo: "https://e-commerce-woad-beta-46.vercel.app",
     repo: "https://github.com/leandroArias1/e-commerce",
   },
   {
     slug: "barricas",
     title: "Controlador de Barricas",
     description:
-      "Aplicación web para gestionar barricas y movimientos dentro de una bodega.",
-    stack: ["React", "Node.js", "SQLite"],
+      "PWA para gestionar barricas y trasiegos en una bodega, con códigos QR y registro en Google Sheets.",
+    stack: ["Node.js", "Express", "PostgreSQL", "Google Sheets"],
     image: "/projects/barricas.png",
-    demo: "https://bodega-maqueta.onrender.com/crear",
     repo: "https://github.com/leandroArias1/barricas",
   },
   {
